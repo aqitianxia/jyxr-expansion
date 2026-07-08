@@ -1,0 +1,11 @@
+.DS_Store
+.backups/
+.godot/
+.import/
+*.import
+bin/
+obj/
+userdata/
+launcher/
+*.tmp
+*.bak

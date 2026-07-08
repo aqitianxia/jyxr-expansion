@@ -1,0 +1,11 @@
+{
+  "id": "jyxr-expansion",
+  "name": "金庸群侠传XR 扩展内容",
+  "version": "0.1.0",
+  "date": "2026-07-08",
+  "description": "基于基础内容复制的扩展 MOD，用于新增剧情、地图事件和自定义内容。",
+  "author": "zheng",
+  "packs": [],
+  "assemblies": [],
+  "minClientVersion": "0.1.0"
+}
